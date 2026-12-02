@@ -1,6 +1,6 @@
 # 💫 About Me
-KIIT Undergrad'26 | Machine Learning • Deep Learning • Reinforcement Learning  
-Focused on **end-to-end ML systems**, **MLOps**.  
+KIIT Undergrad'26 | Software Development • Backend Development • Machine Learning • Deep Learning • Reinforcement Learning  
+Focused on **end-to-end systems**.
 I enjoy building production-ready ML pipelines and data-driven systems.
 --
 
